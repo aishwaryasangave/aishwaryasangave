@@ -19,10 +19,7 @@ I am passionate about learning new security technologies, developing practical s
 - Application Security
 
 ### 💻 Technical Skills
-- **Programming:** Java, Python, SQL, JavaScript
-- **Web Technologies:** HTML, CSS
-- **Security Tools:** John the Ripper, Hashcat
-- **Development:** Full Stack Java Development
+Cybersecurity, Information Security, Vulnerability Assessment, Penetration Testing (VAPT), Web Application Security, Network Security, OSINT, SIEM Fundamentals, Python Scripting, Malware Analysis Fundamentals, Risk Assessment, Authentication & Access Control, Security Auditing.
 
 ### 🎓 Education
 - M.Tech Cyber Security – JSPM University, Pune (2025–2027)
