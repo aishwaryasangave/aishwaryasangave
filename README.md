@@ -58,5 +58,5 @@ Interested in exploring international career opportunities in the Cybersecurity 
 
 ### 🤝 Connect With Me
 - **GitHub:** https://github.com/aishwaryasangave
-- **LinkedIn:** [Connect with me]linkedin.com/in/aishwarya-sangave 
+- **LinkedIn:** linkedin.com/in/aishwarya-sangave 
 
